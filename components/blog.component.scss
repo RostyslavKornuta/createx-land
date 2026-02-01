@@ -1,0 +1,101 @@
+@use "../colors.scss" as colors;
+
+.blog {
+  padding: 120px 0 180px;
+
+  .section__header {
+    padding-right: 2px;
+  }
+
+  &__cards {
+    margin-top: 60px;
+    display: flex;
+    gap: 30px;
+  }
+
+  &__card {
+    max-width: 390px;
+    flex: 1;
+
+    .button__text {
+      gap: 12px;
+    }
+
+    &-image {
+      position: relative;
+      max-height: 300px;
+
+      &__category {
+        padding: 1px 8px;
+        position: absolute;
+        top: 12px;
+        left: 12px;
+        display: flex;
+        align-items: center;
+        gap: 4px;
+        background-color: white;
+        border-radius: 4px;
+
+        &-text {
+          font-size: 14px;
+          line-height: 1.5;
+          color: colors.$gray-800;
+        }
+      }
+    }
+
+    &-info {
+      margin-top: 16px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+
+      &__block {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+
+        &-text {
+          font-size: 14px;
+          line-height: 1.5;
+          color: colors.$gray-700;
+        }
+      }
+
+      .divider {
+        width: 1px;
+        height: 12px;
+        background-color: colors.$gray-700;
+        border-radius: 1px;
+      }
+    }
+
+    &-category {
+      font-size: 14px;
+      line-height: 1.5;
+      font-weight: 700;
+      color: colors.$gray-700;
+    }
+
+    &-title {
+      margin: 8px 0;
+      font-size: 20px;
+      line-height: 1.5;
+      font-weight: 700;
+      color: colors.$gray-900;
+    }
+
+    &-description {
+      margin-bottom: 16px;
+      font-size: 16px;
+      line-height: 1.625;
+      color: colors.$gray-800;
+    }
+
+    .arrow__right,
+    .arrow__right::after,
+    .arrow__right::before {
+      background-color: colors.$primary;
+    }
+  }
+}

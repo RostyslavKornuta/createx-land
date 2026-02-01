@@ -1,0 +1,810 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <title>Createx</title>
+  </head>
+  <body>
+    <header class="header">
+      <div class="section__container">
+        <div class="header__container">
+          <a class="header__logo" href="/"
+            ><img src="images/logo-black.svg" alt="Createx logo"
+          /></a>
+          <button
+            class="header__sidebar-button"
+            aria-label="Sidebar action button"
+            onclick="onSidebarAction()"
+          ></button>
+        </div>
+        <div class="header__sidebar">
+          <nav class="header__navigation">
+            <ul class="header__navigation-links">
+              <li class="header__navigation-link">
+                <a href="/about-us">About Us</a>
+              </li>
+              <li class="header__navigation-link">
+                <a href="/courses">Courses</a>
+              </li>
+              <li class="header__navigation-link">
+                <a href="/events">Events</a>
+              </li>
+              <li class="header__navigation-link"><a href="/blog">Blog</a></li>
+              <li class="header__navigation-link">
+                <a href="/contacts">Contacts</a>
+              </li>
+            </ul>
+          </nav>
+          <div class="header__actions">
+            <a href="/contacts" class="button__primary">Get consultation</a>
+            <button class="button__text">
+              <img src="images/icons/person.svg" alt="Person icon" />Log in /
+              Register
+            </button>
+          </div>
+        </div>
+      </div>
+      <div
+        class="header__backdrop"
+        aria-label="backdrop"
+        onclick="onSidebarAction()"
+      ></div>
+    </header>
+    <section class="hero">
+      <div class="section__container">
+        <div class="hero__content">
+          <div class="hero__info">
+            <div class="hero__play">
+              <div class="hero__play-button">
+                <div class="triangle"></div>
+              </div>
+              <p class="hero__play-text">Play showreel</p>
+            </div>
+            <h1 class="hero__title">
+              Enjoy studying with Createx Online Courses
+            </h1>
+            <div class="hero__actions">
+              <a href="/about-us" class="button__secondary">About us</a>
+              <a href="/courses" class="button__primary">Explore courses</a>
+            </div>
+          </div>
+          <img
+            class="hero__illustration"
+            src="images/illustrations/hero-illustration.svg"
+            alt="Person illustration"
+          />
+        </div>
+        <ul class="hero__stats">
+          <li class="hero__stats-item">
+            <p class="hero__stats-item__number">1200</p>
+            <p class="hero__stats-item__text">Students graduated</p>
+          </li>
+          <div class="dot"></div>
+          <li class="hero__stats-item">
+            <p class="hero__stats-item__number">84</p>
+            <p class="hero__stats-item__text">Completed courses</p>
+          </li>
+          <div class="dot"></div>
+          <li class="hero__stats-item">
+            <p class="hero__stats-item__number">16</p>
+            <p class="hero__stats-item__text">Qualified tutors</p>
+          </li>
+          <div class="dot"></div>
+          <li class="hero__stats-item">
+            <p class="hero__stats-item__number">5</p>
+            <p class="hero__stats-item__text">Years of experience</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+    <section class="about">
+      <div class="section__container">
+        <img src="images/person.jpg" alt="Person image" />
+        <div class="about__info">
+          <h4 class="section__title">Who we are</h4>
+          <h2 class="section__subtitle">Why Createx?</h2>
+          <ul class="about__list">
+            <li class="about__list-item">
+              <div class="checkmark"></div>
+              <p class="about__list-item__text">
+                A fermentum in morbi pretium aliquam adipiscing donec tempus.
+              </p>
+            </li>
+            <li class="about__list-item">
+              <div class="checkmark"></div>
+              <p class="about__list-item__text">
+                Vulputate placerat amet pulvinar lorem nisl.
+              </p>
+            </li>
+            <li class="about__list-item">
+              <div class="checkmark"></div>
+              <p class="about__list-item__text">
+                Consequat feugiat habitant gravida quisque elit bibendum id
+                adipiscing sed.
+              </p>
+            </li>
+            <li class="about__list-item">
+              <div class="checkmark"></div>
+              <p class="about__list-item__text">
+                Etiam duis lobortis in fames ultrices commodo nibh.
+              </p>
+            </li>
+            <li class="about__list-item">
+              <div class="checkmark"></div>
+              <p class="about__list-item__text">
+                Tincidunt sagittis neque sem ac eget.
+              </p>
+            </li>
+            <li class="about__list-item">
+              <div class="checkmark"></div>
+              <p class="about__list-item__text">
+                Ultricies amet justo et eget quisque purus vulputate dapibus
+                tortor.
+              </p>
+            </li>
+          </ul>
+          <a href="/about-us" class="button__primary small">More about us</a>
+        </div>
+      </div>
+    </section>
+    <section class="courses">
+      <div class="section__container">
+        <div class="section__header">
+          <div class="section__header-content">
+            <h4 class="section__title">Ready to learn?</h4>
+            <h2 class="section__subtitle">Featured Courses</h2>
+          </div>
+          <a href="/courses" class="button__secondary">View all courses</a>
+        </div>
+        <div class="courses__cards">
+          <article class="courses__card">
+            <a href="/course" class="courses__card-content">
+              <img
+                src="images/employees/employee-1.jpg"
+                alt="Jerome Bell image"
+              />
+              <div class="courses__card-info">
+                <h4 class="courses__card-category MARKETING">Marketing</h4>
+                <h3 class="courses__card-title">
+                  The Ultimate Google Ads Training Course
+                </h3>
+                <div class="courses__card-price">
+                  <span class="red__text">$100</span>
+                  <div class="divider"></div>
+                  <p>by Jerome Bell</p>
+                </div>
+              </div>
+            </a>
+          </article>
+          <article class="courses__card">
+            <a href="/course" class="courses__card-content">
+              <img
+                src="images/employees/employee-2.jpg"
+                alt="Marvin McKinney image"
+              />
+              <div class="courses__card-info">
+                <h4 class="courses__card-category MANAGEMENT">Management</h4>
+                <h3 class="courses__card-title">
+                  Prduct Management Fundamentals
+                </h3>
+                <div class="courses__card-price">
+                  <span class="red__text">$480</span>
+                  <div class="divider"></div>
+                  <p>by Marvin McKinney</p>
+                </div>
+              </div>
+            </a>
+          </article>
+          <article class="courses__card">
+            <a href="/course" class="courses__card-content">
+              <img
+                src="images/employees/employee-3.jpg"
+                alt="Leslie Alexander Li image"
+              />
+              <div class="courses__card-info">
+                <h4 class="courses__card-category RECRUTING">HR & Recruting</h4>
+                <h3 class="courses__card-title">HR Management and Analytics</h3>
+                <div class="courses__card-price">
+                  <span class="red__text">$200</span>
+                  <div class="divider"></div>
+                  <p>by Leslie Alexander Li</p>
+                </div>
+              </div>
+            </a>
+          </article>
+          <article class="courses__card">
+            <a href="/course" class="courses__card-content">
+              <img
+                src="images/employees/employee-4.jpg"
+                alt="Kristin Watson image"
+              />
+              <div class="courses__card-info">
+                <h4 class="courses__card-category MARKETING">Marketing</h4>
+                <h3 class="courses__card-title">
+                  Brand Management & PR Communications
+                </h3>
+                <div class="courses__card-price">
+                  <span class="red__text">$530</span>
+                  <div class="divider"></div>
+                  <p>by Kristin Watson</p>
+                </div>
+              </div>
+            </a>
+          </article>
+          <article class="courses__card">
+            <a href="/course" class="courses__card-content">
+              <img
+                src="images/employees/employee-5.jpg"
+                alt="Dianne Russell image"
+              />
+              <div class="courses__card-info">
+                <h4 class="courses__card-category MANAGEMENT">Management</h4>
+                <h3 class="courses__card-title">
+                  Business Development Management
+                </h3>
+                <div class="courses__card-price">
+                  <span class="red__text">$400</span>
+                  <div class="divider"></div>
+                  <p>by Dianne Russell</p>
+                </div>
+              </div>
+            </a>
+          </article>
+          <article class="courses__card">
+            <a href="/course" class="courses__card-content">
+              <img
+                src="images/employees/employee-6.jpg"
+                alt="Guy Hawkins image"
+              />
+              <div class="courses__card-info">
+                <h4 class="courses__card-category DESIGN">Design</h4>
+                <h3 class="courses__card-title">Graphic Design Basic</h3>
+                <div class="courses__card-price">
+                  <span class="red__text">$500</span>
+                  <div class="divider"></div>
+                  <p>by Guy Hawkins</p>
+                </div>
+              </div>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="benefits">
+      <div class="section__container">
+        <h4 class="section__title center">Our benefits</h4>
+        <h2 class="section__subtitle center">That’s how we do it</h2>
+        <div class="benefits__tabs">
+          <div class="benefits__tab active">
+            <img src="images/icons/star.svg" alt="Star icon" />
+            <p class="benefits__tab-text">Experienced Tutors</p>
+          </div>
+          <div class="benefits__tab">
+            <img src="images/icons/like.svg" alt="Like icon" />
+            <p class="benefits__tab-text">Feedback & Support</p>
+          </div>
+          <div class="benefits__tab">
+            <img src="images/icons/layouts.svg" alt="Layouts icon" />
+            <p class="benefits__tab-text">24/7 Online Library</p>
+          </div>
+          <div class="benefits__tab">
+            <img src="images/icons/chat.svg" alt="Chat icon" />
+            <p class="benefits__tab-text">Community</p>
+          </div>
+        </div>
+        <div class="benefits__content">
+          <div class="benefits__info">
+            <h3 class="benefits__info-title">Only practicing tutors</h3>
+            <p class="benefits__info-description">
+              Urna nisi, arcu cras nunc. Aenean quam est lobortis mi non fames
+              dictum suspendisse. Morbi mauris cras massa ut dolor quis sociis
+              mollis augue. Nunc, sodales tortor sit diam mi amet massa.
+              Fermentum diam diam sociis vestibulum. Nulla nisl accumsan, id
+              dignissim massa ut amet. Amet enim, nisi tempus vehicula.
+            </p>
+          </div>
+          <img
+            src="images/illustrations/benefits-illustration.svg"
+            alt="People illustration"
+          />
+        </div>
+      </div>
+    </section>
+    <section class="events">
+      <div class="section__container">
+        <h4 class="section__title center">Our Events</h4>
+        <h2 class="section__subtitle center">Lectures & workshops</h2>
+        <div class="events__cards">
+          <article class="events__card">
+            <div class="events__card-date">
+              <h3 class="events__card-day">05</h3>
+              <div class="events__card-date__info">
+                <h4 class="events__card-month">August</h4>
+                <p class="events__card-hour">11:00 – 14:00</p>
+              </div>
+            </div>
+            <div class="events__card-content">
+              <h3 class="events__card-title">
+                Formation of the organizational structure of the company in the
+                face of uncertainty.
+              </h3>
+              <h4 class="events__card-subtitle">Onine master-class</h4>
+            </div>
+            <a href="/more" class="button__secondary small">View more</a>
+          </article>
+          <article class="events__card">
+            <div class="events__card-date">
+              <h3 class="events__card-day">24</h3>
+              <div class="events__card-date__info">
+                <h4 class="events__card-month">July</h4>
+                <p class="events__card-hour">11:00 – 12:30</p>
+              </div>
+            </div>
+            <div class="events__card-content">
+              <h3 class="events__card-title">
+                Building a customer service department. Best Practices.
+              </h3>
+              <h4 class="events__card-subtitle">Onine lecture</h4>
+            </div>
+            <a href="/more" class="button__secondary small">View more</a>
+          </article>
+          <article class="events__card">
+            <div class="events__card-date">
+              <h3 class="events__card-day">16</h3>
+              <div class="events__card-date__info">
+                <h4 class="events__card-month">July</h4>
+                <p class="events__card-hour">10:00 – 13:00</p>
+              </div>
+            </div>
+            <div class="events__card-content">
+              <h3 class="events__card-title">
+                How to apply methods of speculative design in practice.
+                Worldbuilding prototyping.
+              </h3>
+              <h4 class="events__card-subtitle">Onine workshop</h4>
+            </div>
+            <a href="/more" class="button__secondary small">View more</a>
+          </article>
+        </div>
+        <div class="events__more">
+          <h3 class="events__more-text">Do you want more?</h3>
+          <a href="/events" class="button__primary">Explore all events</a>
+        </div>
+      </div>
+    </section>
+    <section class="certificate">
+      <div class="section__container">
+        <div class="certificate__content">
+          <div class="certificate__info">
+            <h4 class="section__title">Createx Certificate</h4>
+            <h2 class="section__subtitle">Your expertise will be confirmed</h2>
+            <p class="certificate__description">
+              We are accredited by international professional organizations and
+              institutes:
+            </p>
+            <div class="certificate__logos">
+              <img
+                src="images/logos/logo-strategy.svg"
+                alt="Del Mar Strategy logo"
+              />
+              <img
+                src="images/logos/logo-consulting.svg"
+                alt="Sentinal Consulting logo"
+              />
+              <img src="images/logos/logo-national.svg" alt="National logo" />
+            </div>
+          </div>
+          <img
+            class="certificate__image"
+            src="images/certificate.jpg"
+            alt="Certificate image"
+          />
+        </div>
+      </div>
+    </section>
+    <section class="team">
+      <div class="section__container">
+        <div class="section__header">
+          <div class="section__header-content">
+            <h4 class="section__title">Best tutors are all here</h4>
+            <h2 class="section__subtitle">Meet our team</h2>
+          </div>
+          <div class="section__header-actions">
+            <button class="button__text">
+              <div class="arrow">
+                <div class="arrow__left"></div>
+              </div>
+            </button>
+            <button class="button__text">
+              <div class="arrow">
+                <div class="arrow__right"></div>
+              </div>
+            </button>
+          </div>
+        </div>
+        <div class="team__cards">
+          <article class="team__card">
+            <div class="team__card-image">
+              <img
+                src="images/employees/employee-5.jpg"
+                alt="Dianne Russell image"
+              />
+              <div class="team__card-image__shadow"></div>
+              <div class="team__card-image__icons">
+                <a href="/facebook">
+                  <img src="images/icons/facebook.svg" alt="Facebook icon" />
+                </a>
+                <a href="/instagram">
+                  <img src="images/icons/instagram.svg" alt="Instagram icon" />
+                </a>
+                <a href="/linked-in">
+                  <img src="images/icons/linked-in.svg" alt="LinkedIn icon" />
+                </a>
+              </div>
+            </div>
+            <h3 class="team__card-title">Dianne Russell</h3>
+            <h4 class="team__card-subtitle">Founder and CEO</h4>
+          </article>
+          <article class="team__card">
+            <div class="team__card-image">
+              <img
+                src="images/employees/employee-1.jpg"
+                alt="Jerome Bell image"
+              />
+              <div class="team__card-image__shadow"></div>
+              <div class="team__card-image__icons">
+                <a href="/facebook">
+                  <img src="images/icons/facebook.svg" alt="Facebook icon" />
+                </a>
+                <a href="/instagram">
+                  <img src="images/icons/instagram.svg" alt="Instagram icon" />
+                </a>
+                <a href="/linked-in">
+                  <img src="images/icons/linked-in.svg" alt="LinkedIn icon" />
+                </a>
+              </div>
+            </div>
+            <h3 class="team__card-title">Jerome Bell</h3>
+            <h4 class="team__card-subtitle">Founder and Program Director</h4>
+          </article>
+          <article class="team__card">
+            <div class="team__card-image">
+              <img
+                src="images/employees/employee-4.jpg"
+                alt="Kristin Watson image"
+              />
+              <div class="team__card-image__shadow"></div>
+              <div class="team__card-image__icons">
+                <a href="/facebook">
+                  <img src="images/icons/facebook.svg" alt="Facebook icon" />
+                </a>
+                <a href="/instagram">
+                  <img src="images/icons/instagram.svg" alt="Instagram icon" />
+                </a>
+                <a href="/linked-in">
+                  <img src="images/icons/linked-in.svg" alt="LinkedIn icon" />
+                </a>
+              </div>
+            </div>
+            <h3 class="team__card-title">Kristin Watson</h3>
+            <h4 class="team__card-subtitle">
+              Marketer, Curator of Marketing Course
+            </h4>
+          </article>
+          <article class="team__card">
+            <div class="team__card-image">
+              <img
+                src="images/employees/employee-2.jpg"
+                alt="Marvin McKinney image"
+              />
+              <div class="team__card-image__shadow"></div>
+              <div class="team__card-image__icons">
+                <a href="/facebook">
+                  <img src="images/icons/facebook.svg" alt="Facebook icon" />
+                </a>
+                <a href="/instagram">
+                  <img src="images/icons/instagram.svg" alt="Instagram icon" />
+                </a>
+                <a href="/linked-in">
+                  <img src="images/icons/linked-in.svg" alt="LinkedIn icon" />
+                </a>
+              </div>
+            </div>
+            <h3 class="team__card-title">Marvin McKinney</h3>
+            <h4 class="team__card-subtitle">
+              PM, Curator of Management Course
+            </h4>
+          </article>
+        </div>
+        <h4 class="section__title center">TESTIMONIALS</h4>
+        <h2 class="section__subtitle center">What our students say</h2>
+        <div class="team__testimonial">
+          <div class="team__testimonial-block">
+            <button class="button__text">
+              <div class="arrow">
+                <div class="arrow__left"></div>
+              </div>
+            </button>
+            <div class="team__testimonial-content">
+              <div class="team__testimonial-quotes">
+                <div class="team__testimonial-quote"></div>
+                <div class="team__testimonial-quote"></div>
+              </div>
+              <div class="team__testimonial-content__block">
+                <p class="team__testimonial-text">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                  Justo, amet lectus quam viverra mus lobortis fermentum amet,
+                  eu. Pulvinar eu sed purus facilisi. Vitae id turpis tempus
+                  ornare turpis quis non. Congue tortor in euismod vulputate
+                  etiam eros. Pulvinar neque pharetra arcu diam maecenas diam
+                  integer in.
+                </p>
+                <div class="team__testimonial-user">
+                  <img
+                    src="images/testimonial-user.png"
+                    alt="Eleanor Pena image"
+                  />
+                  <div class="team__testimonial-user__info">
+                    <h5 class="team__testimonial-user__title">Eleanor Pena</h5>
+                    <h6 class="team__testimonial-user__subtitle">
+                      Position, Course
+                    </h6>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <button class="button__text">
+              <div class="arrow">
+                <div class="arrow__right"></div>
+              </div>
+            </button>
+          </div>
+          <div class="team__testimonial-progress">
+            <div class="team__testimonial-progress__bar active"></div>
+            <div class="team__testimonial-progress__bar"></div>
+            <div class="team__testimonial-progress__bar"></div>
+            <div class="team__testimonial-progress__bar"></div>
+            <div class="team__testimonial-progress__bar"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="blog">
+      <div class="section__container">
+        <div class="section__header">
+          <div class="section__content">
+            <h4 class="section__title">Our blog</h4>
+            <h2 class="section__subtitle">Latest posts</h2>
+          </div>
+          <a href="/blog" class="button__primary">Go to blog</a>
+        </div>
+        <div class="blog__cards">
+          <article class="blog__card">
+            <div class="blog__card-image">
+              <img src="images/blog-1.svg" alt="image" />
+              <div class="blog__card-image__category">
+                <img src="images/icons/microphone.svg" alt="Microphone icon" />
+                <p class="blog__card-image__category-text">Podcast</p>
+              </div>
+            </div>
+            <div class="blog__card-info">
+              <p class="blog__card-category">Marketing</p>
+              <div class="divider"></div>
+              <div class="blog__card-info__block">
+                <img src="images/icons/calendar.svg" alt="Calendar icon" />
+                <p class="blog__card-info__block-text">September 4, 2020</p>
+              </div>
+              <div class="divider"></div>
+              <div class="blog__card-info__block">
+                <img src="images/icons/clock.svg" alt="Clock icon" />
+                <p class="blog__card-info__block-text">36 min</p>
+              </div>
+            </div>
+            <h4 class="blog__card-title">
+              What is traffic arbitrage and does it really make money?
+            </h4>
+            <p class="blog__card-description">
+              Pharetra, ullamcorper iaculis viverra parturient sed id sed.
+              Convallis proin dignissim lacus, purus gravida...
+            </p>
+            <a href="/podcast" class="button__text"
+              >Listen
+              <div class="arrow__right"></div
+            ></a>
+          </article>
+          <article class="blog__card">
+            <div class="blog__card-image">
+              <img src="images/blog-2.svg" alt="image" />
+              <div class="blog__card-image__category">
+                <img src="images/icons/play.svg" alt="Play icon" />
+                <p class="blog__card-image__category-text">Video</p>
+              </div>
+            </div>
+            <div class="blog__card-info">
+              <p class="blog__card-category">Management</p>
+              <div class="divider"></div>
+              <div class="blog__card-info__block">
+                <img src="images/icons/calendar.svg" alt="Calendar icon" />
+                <p class="blog__card-info__block-text">August 25, 2020</p>
+              </div>
+              <div class="divider"></div>
+              <div class="blog__card-info__block">
+                <img src="images/icons/clock.svg" alt="Clock icon" />
+                <p class="blog__card-info__block-text">45 min</p>
+              </div>
+            </div>
+            <h4 class="blog__card-title">
+              What to do and who to talk to if you want to get feedback on the
+              product
+            </h4>
+            <p class="blog__card-description">
+              Neque a, senectus consectetur odio in aliquet nec eu. Ultricies ac
+              nibh urna urna sagittis faucibus...
+            </p>
+            <a href="/podcast" class="button__text"
+              >Watch
+              <div class="arrow__right"></div
+            ></a>
+          </article>
+          <article class="blog__card">
+            <div class="blog__card-image">
+              <img src="images/blog-3.svg" alt="image" />
+              <div class="blog__card-image__category">
+                <img src="images/icons/file.svg" alt="File icon" />
+                <p class="blog__card-image__category-text">Article</p>
+              </div>
+            </div>
+            <div class="blog__card-info">
+              <p class="blog__card-category">Design</p>
+              <div class="divider"></div>
+              <div class="blog__card-info__block">
+                <img src="images/icons/calendar.svg" alt="Calendar icon" />
+                <p class="blog__card-info__block-text">August 8, 2020</p>
+              </div>
+            </div>
+            <h4 class="blog__card-title">
+              Should you choose a creative profession if you are attracted to
+              creativity?
+            </h4>
+            <p class="blog__card-description">
+              Curabitur nisl tincidunt eros venenatis vestibulum ac placerat.
+              Tortor, viverra sed vulputate ultrices...
+            </p>
+            <a href="/podcast" class="button__text"
+              >Read
+              <div class="arrow__right"></div
+            ></a>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="subscribe">
+      <div class="section__container">
+        <div class="section__container-header">
+          <h4 class="section__title center">Don’t miss anything</h4>
+          <h2 class="section__subtitle center">
+            Subscribe to the Createx School announcements
+          </h2>
+        </div>
+        <form class="subscribe__form">
+          <input type="text" placeholder="Your working email" />
+          <button class="button__primary" type="submit">Subscribe</button>
+        </form>
+      </div>
+    </section>
+    <footer class="footer">
+      <div class="section__container">
+        <div class="footer__content">
+          <a href="/">
+            <img src="images/logo-white.svg" alt="Createx logo" />
+          </a>
+          <p class="footer__content-description">
+            Createx Online School is a leader in online studying. We have lots
+            of courses and programs from the main market experts. We provide
+            relevant approaches to online learning, internships and employment
+            in the largest companies in the country.
+          </p>
+          <div class="footer__content-icons">
+            <a href="/facebook">
+              <img src="images/icons/facebook.svg" alt="Facebook icon" />
+            </a>
+            <a href="/twitter">
+              <img src="images/icons/twitter.svg" alt="Twitter icon" />
+            </a>
+            <a href="/youtube">
+              <img src="images/icons/youtube.svg" alt="Yacebook icon" />
+            </a>
+            <a href="/telegram">
+              <img src="images/icons/telegram.svg" alt="Telegram icon" />
+            </a>
+            <a href="/instagram">
+              <img src="images/icons/instagram.svg" alt="Instagram icon" />
+            </a>
+            <a href="/linked-in">
+              <img src="images/icons/linked-in.svg" alt="LinkedIn icon" />
+            </a>
+          </div>
+        </div>
+        <ul class="footer__links">
+          <h4 class="footer__links-title">Site Map</h4>
+          <li class="footer__link">
+            <a href="/about">About Us</a>
+          </li>
+          <li class="footer__link">
+            <a href="/courses">Courses</a>
+          </li>
+          <li class="footer__link">
+            <a href="/events">Events</a>
+          </li>
+          <li class="footer__link">
+            <a href="/blog">Blog</a>
+          </li>
+          <li class="footer__link">
+            <a href="/contacts">Contacts</a>
+          </li>
+        </ul>
+        <ul class="footer__links">
+          <h4 class="footer__links-title">Courses</h4>
+          <li class="footer__link">
+            <a href="/category/marketing">Marketing</a>
+          </li>
+          <li class="footer__link">
+            <a href="/category/management">Management</a>
+          </li>
+          <li class="footer__link">
+            <a href="/category/recruting">HR & Recruting</a>
+          </li>
+          <li class="footer__link">
+            <a href="/category/design">Design</a>
+          </li>
+          <li class="footer__link">
+            <a href="/category/development">Development</a>
+          </li>
+        </ul>
+        <ul class="footer__links">
+          <h4 class="footer__links-title">Contact Us</h4>
+          <li class="footer__link">
+            <img src="images/icons/phone.svg" alt="Phone icon" />
+            <a href="tel:(405) 555-0128">(405) 555-0128</a>
+          </li>
+          <li class="footer__link">
+            <img src="images/icons/mail.svg" alt="Mail icon" />
+            <a href="mailto:hello@createx.com">hello@createx.com</a>
+          </li>
+        </ul>
+        <div class="footer__sign">
+          <h4 class="footer__sign-title">SIGN UP TO OUR NEWSLETTER</h4>
+          <div class="footer__sign-input">
+            <input type="email" placeholder="Email address" />
+            <div class="arrow__right"></div>
+          </div>
+          <p class="footer__sign-description">
+            *Subscribe to our newsletter to receive communications and early
+            updates from Createx SEO Agency.
+          </p>
+        </div>
+      </div>
+    </footer>
+    <div class="subfooter">
+      <div class="section__container">
+        <div class="subfooter__text">
+          <p>© All rights reserved. Made with</p>
+          <img src="images/icons/heart.svg" alt="Heart icon" />
+          <a href="/createx">by Createx Studio</a>
+        </div>
+        <button class="button__text">GO TO TOP</button>
+      </div>
+    </div>
+    -->
+
+    <script src="index.js"></script>
+  </body>
+</html>

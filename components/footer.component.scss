@@ -1,0 +1,125 @@
+@use "../colors.scss" as colors;
+
+.footer {
+  padding: 80px 0 60px;
+  background-color: colors.$gray-900;
+
+  .section__container {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  &__content {
+    max-width: 280px;
+
+    &-description {
+      margin: 21px 0 38px;
+      font-size: 12px;
+      line-height: 1.5;
+      color: colors.$gray;
+    }
+
+    &-icons {
+      display: flex;
+      gap: 20px;
+
+      img {
+        width: 24px;
+        height: 24px;
+      }
+    }
+  }
+
+  &__links:nth-of-type(3) {
+    .footer__link {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+  }
+
+  &__links-title,
+  &__sign-title {
+    margin-bottom: 12px;
+    font-size: 16px;
+    line-height: 1.5;
+    font-weight: 700;
+    color: white;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+
+  &__link {
+    font-size: 16px;
+    line-height: 1.625;
+    color: colors.$gray;
+
+    &:not(:last-child) {
+      margin-bottom: 8px;
+    }
+  }
+
+  &__sign {
+    max-width: 286px;
+
+    &-input {
+      margin: 24px 0 12px;
+      padding: 9px 12px;
+      display: flex;
+      align-items: center;
+      border: 1px solid #ffffff33;
+      border-radius: 4px;
+      background-color: #393c46;
+
+      input {
+        padding: 0;
+        background: transparent;
+        border: none;
+        outline: none;
+
+        &::placeholder {
+          font-size: 12px;
+          line-height: 1.5;
+        }
+      }
+
+      .arrow__right,
+      .arrow__right::after,
+      .arrow__right::before {
+        background-color: white;
+      }
+    }
+
+    &-description {
+      font-size: 10px;
+      line-height: 1.5;
+      color: white;
+    }
+  }
+}
+
+.subfooter {
+  padding: 18px 0 19px;
+  background-color: #292c37;
+
+  .section__container {
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+  }
+
+  .button__text {
+    font-size: 14px;
+    line-height: 1.5;
+    color: colors.$gray;
+  }
+
+  &__text {
+    display: flex;
+    align-items: start;
+    gap: 4px;
+    font-size: 12px;
+    line-height: 1.5;
+    color: white;
+  }
+}

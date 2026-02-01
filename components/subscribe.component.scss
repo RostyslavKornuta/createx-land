@@ -1,0 +1,19 @@
+.subscribe {
+  padding: 120px 0 180px;
+  background-image: url("../images/backgrounds/subscribe-bg.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+
+  .section__container-header {
+    max-width: 810px;
+    margin: 0 auto;
+  }
+
+  &__form {
+    margin: 60px auto 0;
+    max-width: 600px;
+    display: flex;
+    gap: 24px;
+  }
+}
